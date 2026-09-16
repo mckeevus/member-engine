@@ -166,7 +166,6 @@
     }
 
     h1, h2, h3, p { margin-top: 0; }
-    h1, h2 { text-wrap: balance; }
 
     h1 {
       max-width: 800px;
@@ -179,17 +178,10 @@
 
     .hero-copy {
       max-width: 670px;
-      margin-bottom: 14px;
+      margin-bottom: 36px;
       color: #d7dcf1;
       font-size: clamp(1.08rem, 2vw, 1.35rem);
       line-height: 1.55;
-    }
-
-    .hero-audience {
-      max-width: 670px;
-      margin-bottom: 36px;
-      color: var(--white);
-      font-weight: 780;
     }
 
     .button {
@@ -312,16 +304,6 @@
 
     .calculator {
       padding-top: 0;
-    }
-
-    .economics-line {
-      max-width: 900px;
-      margin: 0 auto 30px;
-      color: var(--ink);
-      font-size: clamp(1.08rem, 2vw, 1.28rem);
-      font-weight: 760;
-      text-align: center;
-      text-wrap: balance;
     }
 
     .calculator-shell {
@@ -717,20 +699,6 @@
 
     .offer-box p { margin-bottom: 0; color: #f0efff; }
 
-    .spots-badge {
-      display: inline-flex;
-      margin-bottom: 22px;
-      padding: 8px 12px;
-      border: 1px solid rgba(201, 255, 74, .7);
-      border-radius: 999px;
-      background: rgba(201, 255, 74, .1);
-      color: var(--acid);
-      font-size: .78rem;
-      font-weight: 900;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-    }
-
     .fit-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -776,14 +744,6 @@
       margin: 0 auto 34px;
       color: #cbd2ea;
       font-size: 1.15rem;
-    }
-
-    .final-cta .cta-spots {
-      margin-top: -18px;
-      margin-bottom: 28px;
-      color: var(--acid);
-      font-size: .9rem;
-      font-weight: 850;
     }
 
     .lead-form {
@@ -934,8 +894,7 @@
           <p class="eyebrow">Win-back campaigns for membership businesses</p>
           <h1>Win back your lost members.</h1>
           <p class="hero-copy">You already did the hard work of finding them. I run targeted email and text campaigns that give former members a good reason to come back.</p>
-          <p class="hero-audience">For gyms, studios, martial arts schools and other local membership businesses.</p>
-          <a class="button" href="#calculator">See how much revenue you could win back <span class="arrow" aria-hidden="true">↓</span></a>
+          <a class="button" href="#calculator">See what your old member list is worth <span class="arrow" aria-hidden="true">↓</span></a>
         </div>
 
         <aside class="proof-card" aria-label="What the campaign includes">
@@ -966,8 +925,7 @@
           <p class="section-tag">The difference</p>
           <div>
             <h2>Different members left for different reasons.</h2>
-            <p class="lead">A lot can change after someone cancels. Maybe price was the problem. Maybe they got injured. Maybe life got busy. Maybe they always meant to come back and simply didn’t. The reason someone left six months ago isn’t necessarily a reason they won’t join today.</p>
-            <p class="lead" style="margin-top: 20px;">That’s why I don’t blast your entire old member list with the same “20% OFF!” message and hope for the best. I segment former members by why they left, then match the message and comeback offer to the person.</p>
+            <p class="lead">A useful win-back campaign does more than send the same discount to everyone. I use the information available in your member records to segment the list and match the message and comeback offer to the reason they left.</p>
             <p class="reason-example">The member who left because of price should not receive the same offer as someone who was injured, changed shifts or simply fell out of the habit.</p>
           </div>
         </div>
@@ -976,7 +934,6 @@
 
     <section class="calculator" id="calculator" aria-labelledby="calculator-title">
       <div class="wrap">
-        <p class="economics-line">You don’t need everyone to come back. Even a small win-back rate can turn an old member list into meaningful recurring revenue.</p>
         <div class="calculator-shell">
           <div class="calculator-controls">
             <p class="section-tag">Win-back calculator</p>
@@ -1082,13 +1039,12 @@
       <div class="wrap offer-grid">
         <div>
           <p class="eyebrow">The first campaign</p>
-          <span class="spots-badge">Three free case-study campaigns</span>
           <h2>Your first win-back campaign is free.</h2>
-          <p class="lead">Yes. Actually free. No setup fee. No campaign fee. No percentage of recovered revenue.</p>
+          <p class="lead">I’m looking for three membership businesses to run a focused seven-day win-back campaign with. There is no setup fee, campaign fee or success fee. You keep every member and every dollar recovered.</p>
         </div>
         <div class="offer-box">
-          <strong>I get proof. You get your old members back.</strong>
-          <p>I’m looking for three membership businesses to become Member Engine’s first case studies. If the campaign produces useful results, you let me document those results without identifying your customers and, if you’re happy with the work, give me an honest testimonial. You keep every member and every dollar recovered.</p>
+          <strong>No ad spend. No fee. No long contract.</strong>
+          <p>Member Engine is new, so I’m earning the first case studies by doing the work for free. If the campaign produces useful results, I’ll ask for an honest testimonial and permission to document the results without identifying your customers.</p>
           <p style="margin-top: 18px;"><strong style="display: inline; color: #ffffff; font-size: inherit;">For reporting:</strong> a member is counted as won back when a former member who received the campaign restarts or purchases a paid membership within 14 days of the first message.</p>
         </div>
       </div>
@@ -1103,12 +1059,6 @@
             <h2>Hi, I’m Steve Forrester.</h2>
             <p class="lead">I started Member Engine to do one clearly defined job: help membership businesses recover customers they have already spent time and money acquiring.</p>
             <p class="lead">Member Engine is new. That’s why I’m not asking the first three businesses to rely on testimonials I don’t have yet. I’ll run the first campaign free, measure what happens and let the results speak for the work. You’ll deal directly with me from reviewing the former-member list and shaping the offer through to writing the campaign and reporting the results.</p>
-            <!-- Add 2–3 verified membership/subscription credentials here once Steve supplies them.
-            Examples of the required structure only; do not publish without facts:
-            - [MEMBERSHIP CREDENTIAL]
-            - [RELEVANT RESULT OR EXPERIENCE]
-            - [RELEVANT OPERATIONAL EXPERIENCE]
-            -->
           </div>
         </div>
       </div>
@@ -1158,9 +1108,8 @@
 
     <section class="final-cta" id="start">
       <div class="wrap">
-        <h2>Let’s see who’s worth winning back.</h2>
-        <p>Leave your email. I’ll ask a few questions about your former-member list and tell you whether I think a win-back campaign is worth running.</p>
-        <p class="cta-spots">I’m currently looking for three businesses for the free case-study campaign.</p>
+        <h2>Got a list of old members?</h2>
+        <p>Leave your email and I’ll get in touch about the free seven-day campaign.</p>
         <div class="sender-form-field" data-sender-form-id="mtshomfnevoe49szoo1" style="text-align: left"></div>
         <p class="sender-privacy">By submitting, you’re asking Member Engine to contact you about a win-back campaign. Read the <a href="privacy.html">privacy notice</a>.</p>
       </div>
