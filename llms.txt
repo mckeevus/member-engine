@@ -1,35 +1,17 @@
 # Member Engine
 
-> Member Engine helps membership businesses and associations keep their members: retention strategy and win-back campaigns by Steve Forrester, Melbourne.
+> Steve Forrester helps membership businesses and associations spot where members drop away, test practical changes and measure who stays.
 
-## About
+Steve Forrester runs Member Engine in Melbourne, Victoria, Australia. He works directly with membership businesses, professional associations, community organisations and subscription businesses.
 
-- Business name: Member Engine
-- Founder: Steve Forrester
-- Location: Melbourne, Victoria, Australia
-- Website: https://memberengine.co/
+## Approach
 
-## What Member Engine does
-
-- Retention strategy: working out why members leave and what to fix first
-- Retention audits: a review of how members join, engage, renew and lapse
-- Win-back campaigns: considered, opt-out friendly campaigns to former members
-- Member journey and renewal process work: improving the path from joining through to renewal
-
-## Who it helps
-
-- Membership businesses, such as gyms, fitness studios, martial arts schools and swim schools
-- Professional associations and other membership organisations
-
-## Key facts
-
-- You deal directly with the founder, Steve Forrester, from reviewing the member list through to reporting results.
-- Member Engine is new. The first campaign for the first businesses is run free so the results can speak for the work.
-- Contact is through the form on the home page. There is no email address published on the site.
+Start with joins, departures and renewals among those due. Compare changes in behaviour among current members (The Going) with feedback from former members (The Gone). Check what people joined for, why they return, who they know, when help arrives, what has changed and what comes next. Choose one practical change with the team and measure its effect using existing tools.
 
 ## Links
 
-- [Home](https://memberengine.co/)
-- [Facts about Member Engine](https://memberengine.co/facts.html)
-- [Contact form](https://memberengine.co/#start)
-- [Privacy notice](https://memberengine.co/privacy.html)
+- [Member Engine](https://memberengine.co/)
+- [Membership growth calculator](https://memberengine.co/#calculator) uses illustrative figures, not client results.
+- [Business facts](https://memberengine.co/facts)
+- [Contact Steve](https://memberengine.co/#start)
+- [Privacy](https://memberengine.co/privacy)

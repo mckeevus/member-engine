@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Member Engine helps membership businesses and associations keep their members: retention strategy and win-back campaigns by Steve Forrester, Melbourne.">
+  <meta name="description" content="Steve Forrester helps membership businesses and associations spot where members drop away, test practical changes and measure who stays.">
   <meta name="theme-color" content="#10162f">
-  <meta property="og:title" content="Win Back Lost Members | Member Engine">
-  <meta property="og:description" content="Member Engine helps membership businesses and associations keep their members: retention strategy and win-back campaigns by Steve Forrester, Melbourne.">
+  <meta property="og:title" content="Member Retention Strategy | Member Engine">
+  <meta property="og:description" content="Steve Forrester helps membership businesses and associations spot where members drop away, test practical changes and measure who stays.">
   <meta property="og:url" content="https://memberengine.co/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Member Engine">
@@ -19,7 +19,7 @@
       "@id": "https://memberengine.co/#business",
       "name": "Member Engine",
       "url": "https://memberengine.co/",
-      "description": "Member Engine helps membership businesses and associations keep their members: retention strategy and win-back campaigns by Steve Forrester, Melbourne.",
+      "description": "Steve Forrester helps membership businesses and associations spot where members drop away, test practical changes and measure who stays.",
       "founder": {
         "@id": "https://memberengine.co/#steve-forrester"
       },
@@ -58,34 +58,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How old can my former-member list be?",
+          "name": "Who do you work with?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "There isn’t one fixed cut-off. A list from the past few years may still be useful if the records are current and your business is permitted to contact those people. We’ll begin with the most recent and relevant former members, then decide whether older segments are worth including."
+            "text": "I work with people who run memberships, from professional associations and community organisations to studios and subscription businesses. If people make a regular decision to stay or leave, we can look at what shapes that decision."
           }
         },
         {
           "@type": "Question",
-          "name": "What information do you need?",
+          "name": "What do I need for a first conversation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At minimum, a first name and an email address or mobile number. Cancellation date, previous membership and the reason they left are helpful when available. I’ll also need your current unsubscribe and do-not-contact records. I don’t need payment details or sensitive health information."
+            "text": "A rough count of how many people joined and left over the same period is enough. If people renew annually, bring the number due to renew and the number who did. Please keep names and member records out of the enquiry form."
           }
         },
         {
           "@type": "Question",
-          "name": "Will this annoy my former members?",
+          "name": "Do we need new software?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The campaign is designed to avoid a generic blast. Messages are limited, relevant to the reason someone left, sent under your business name and include a clear opt-out. You approve the audience, offer and messages before anything is sent."
+            "text": "We start with what you have. A spreadsheet, your usual member records and a few conversations can be enough to see where to look first."
           }
         },
         {
           "@type": "Question",
-          "name": "What happens after the free campaign?",
+          "name": "What will we measure?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nothing happens automatically. I’ll show you the results. If you’d like to run another campaign, we can talk about it. If not, there’s no obligation to continue."
+            "text": "We agree on one change and what would count as progress. If the change is helping new members book a second visit, we might track how many return within a month. Then we check whether more of them stay when renewal comes around."
           }
         }
       ]
@@ -93,7 +93,7 @@
   ]
 }
   </script>
-  <title>Win Back Lost Members | Member Engine</title>
+  <title>Member Retention Strategy | Member Engine</title>
   <script>
     (function (s, e, n, d, er) {
       s['Sender'] = er;
@@ -962,6 +962,31 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; }
     }
+  
+    .calculator,.founder-section {padding-top:clamp(42px,6vw,85px)}
+    .founder-card .button {margin-top:24px}
+    .hero-grid {align-items:center}
+    .hero {min-height:0}
+    h1 {font-size:clamp(2.85rem,6vw,5.7rem);line-height:1.01;letter-spacing:-.065em}
+    h1 span {color:var(--acid)}
+    .proof-card {background:#181f40eb}
+    .bars {display:grid;gap:24px}
+    .bars div {display:flex;justify-content:space-between;flex-wrap:wrap;align-items:baseline;font-size:1rem;font-weight:700}
+    .bars b {font-size:1.5rem}
+    .bars div:after {content:"";margin-top:7px;flex-basis:100%;height:12px;border-radius:3px;background:linear-gradient(90deg,var(--tone) var(--size),#343b5d var(--size))}
+    .bars div:last-child {color:var(--acid)}
+    .step-number {margin-bottom:25px}
+    .step {min-height:0}
+    .steps .step:nth-child(3n) {border-right:0}
+    .steps .step:nth-child(4) {padding-left:0}
+    .steps .step:nth-child(n+4) {border-top:1px solid var(--line)}
+    .steps h3 {font-size:1.55rem;letter-spacing:-.04em;line-height:1.12}
+    .result-stat strong {font-size:clamp(1.25rem,2.3vw,1.95rem)}
+    .result-stat {min-width:0}
+    .calculator-result,.calculator-controls {min-width:0}
+    .proof-label {color:#d5daf1}
+    @media(max-width:900px){.steps{grid-template-columns:1fr}.steps .step{padding:26px 0;border-right:none;border-bottom:1px solid var(--line);border-top:none!important}}
+    @media(max-width:540px){.hero-grid{gap:32px}.calculator-result,.calculator-controls{padding:25px 18px}.result-grid{grid-template-columns:1fr}.range-head{gap:10px}.hero::before{opacity:.32}.hero h1{font-size:clamp(2.4rem,10vw,3.5rem)}}
   </style>
 </head>
 <body>
@@ -979,44 +1004,19 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <p class="eyebrow">Win-back campaigns for membership businesses</p>
-          <h1>Win back your lost members.</h1>
-          <p class="hero-copy">You already did the hard work of finding them. I run targeted email and text campaigns that give former members a good reason to come back.</p>
-          <a class="button" href="#calculator">See what your old member list is worth <span class="arrow" aria-hidden="true">↓</span></a>
+          <p class="eyebrow">Member retention with Steve Forrester</p>
+          <h1>30 people joined.<br><span>You grew by 5.</span></h1>
+          <p class="hero-copy">While you were signing up new members, 25 people left. I’ll help you find out where you’re losing people and work with your team to give them a reason to stay.</p>
+          <a class="button" href="#calculator">Check your own numbers <span class="arrow" aria-hidden="true">↓</span></a>
         </div>
-
-        <aside class="proof-card" aria-label="What the campaign includes">
-          <p class="proof-label">One focused job</p>
-          <ul class="proof-list">
-            <li><span class="tick" aria-hidden="true">✓</span><span>Your old member list</span></li>
-            <li><span class="tick" aria-hidden="true">✓</span><span>Offers matched to why they left</span></li>
-            <li><span class="tick" aria-hidden="true">✓</span><span>Email and text outreach</span></li>
-            <li><span class="tick" aria-hidden="true">✓</span><span>Members back through the door</span></li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap intro">
-        <p class="section-tag">The opportunity</p>
-        <div>
-          <h2>Your old member list isn’t dead.</h2>
-          <p class="lead">It’s full of people who already know your business, trusted you enough to join and may only need the right reason to return. That makes them much easier to win back than a complete stranger.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="reason-section">
-      <div class="wrap">
-        <div class="reason-card">
-          <p class="section-tag">The difference</p>
-          <div>
-            <h2>Different members left for different reasons.</h2>
-            <p class="lead">A useful win-back campaign does more than send the same discount to everyone. I use the information available in your member records to segment the list and match the message and comeback offer to the reason they left.</p>
-            <p class="reason-example">The member who left because of price should not receive the same offer as someone who was injured, changed shifts or simply fell out of the habit.</p>
+        <aside class="proof-card" aria-label="Example of one month of membership growth">
+          <p class="proof-label">One month · Example</p>
+          <div class="bars">
+            <div style="--tone:#aaa5ff;--size:100%">Joined <b>30</b></div>
+            <div style="--tone:#ffae93;--size:83.333%">Left <b>25</b></div>
+            <div style="--tone:var(--acid);--size:16.667%">Net growth <b>+5</b></div>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
@@ -1024,116 +1024,69 @@
       <div class="wrap">
         <div class="calculator-shell">
           <div class="calculator-controls">
-            <p class="section-tag">Win-back calculator</p>
-            <h2 id="calculator-title">What could your old member list be worth?</h2>
-            <p class="calculator-intro">Adjust the numbers to get a quick estimate of the membership revenue sitting in your former-member list.</p>
-
+            <p class="section-tag">Growth calculator</p>
+            <h2 id="calculator-title">What if more people stayed?</h2>
+            <p class="calculator-intro">Pick a month or a year. Count everyone who joined and everyone who left in that same period. Use the last slider to see what keeping a few more members would change.</p>
             <div class="range-group">
-              <div class="range-head">
-                <label for="past-members">Former members on your list</label>
-                <output class="range-value" id="past-members-value" for="past-members">500</output>
-              </div>
-              <input id="past-members" type="range" min="50" max="5000" step="50" value="500">
-              <div class="range-scale" aria-hidden="true"><span>50</span><span>5,000</span></div>
+              <div class="range-head"><label for="joins">New members</label><output class="range-value" id="joins-value" for="joins">30</output></div>
+              <input id="joins" type="range" min="0" max="500" step="1" value="30">
+              <div class="range-scale" aria-hidden="true"><span>0</span><span id="joins-max">500</span></div>
             </div>
-
             <div class="range-group">
-              <div class="range-head">
-                <label for="monthly-fee">Average monthly membership</label>
-                <output class="range-value" id="monthly-fee-value" for="monthly-fee">$70</output>
-              </div>
-              <input id="monthly-fee" type="range" min="20" max="300" step="5" value="70">
-              <div class="range-scale" aria-hidden="true"><span>$20</span><span>$300</span></div>
+              <div class="range-head"><label for="losses">Members who left</label><output class="range-value" id="losses-value" for="losses">25</output></div>
+              <input id="losses" type="range" min="0" max="500" step="1" value="25">
+              <div class="range-scale" aria-hidden="true"><span>0</span><span id="losses-max">500</span></div>
             </div>
-
             <div class="range-group">
-              <div class="range-head">
-                <label for="winback-rate">Members won back</label>
-                <output class="range-value" id="winback-rate-value" for="winback-rate">2%</output>
-              </div>
-              <input id="winback-rate" type="range" min="1" max="15" step="1" value="2">
-              <div class="range-scale" aria-hidden="true"><span>1%</span><span>15%</span></div>
+              <div class="range-head"><label for="saved">What if this many stayed?</label><output class="range-value" id="saved-value" for="saved">5</output></div>
+              <input id="saved" type="range" min="0" max="25" step="1" value="5">
+              <div class="range-scale" aria-hidden="true"><span>0</span><span id="saved-max">25</span></div>
             </div>
           </div>
-
-          <div class="calculator-result" aria-live="polite">
-            <p class="result-kicker">Potential impact</p>
+          <div class="calculator-result" aria-live="polite" aria-atomic="true">
+            <p class="result-kicker">With the same number of sign-ups</p>
             <div class="result-primary">
-              <strong class="result-number" id="recovered-members">10</strong>
-              <span class="result-label">former members back through the door</span>
+              <strong class="result-number" id="scenario">+10</strong>
+              <span class="result-label">net change in this scenario</span>
             </div>
             <div class="result-grid">
-              <div class="result-stat">
-                <strong id="monthly-revenue">$700</strong>
-                <span>recovered monthly revenue</span>
-              </div>
-              <div class="result-stat">
-                <strong id="ninety-day-revenue">$2,100</strong>
-                <span>potential gross revenue over 90 days</span>
-              </div>
+              <div class="result-stat"><strong id="net">+5</strong><span>current net change</span></div>
+              <div class="result-stat"><strong id="remaining">20</strong><span>departures in this example</span></div>
             </div>
-            <p class="calculator-note">This is an illustrative scenario, not a forecast. It assumes recovered members remain for 90 days and excludes discounts, campaign costs, taxes and subsequent cancellations.</p>
-            <a class="result-link" href="#start">Talk to me about a campaign →</a>
+            <p class="calculator-note" id="explain">Keeping 5 more members would have the same effect on headcount as signing up 5 more.</p>
+            <a class="result-link" href="#start">Talk to Steve about retention →</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="process" id="how-it-works">
+    <section class="reason-section" id="how-it-works">
+      <div class="wrap">
+        <div class="reason-card">
+          <p class="section-tag">The Gone and The Going</p>
+          <div>
+            <h2>Who’s gone quiet?</h2>
+            <p class="lead"><strong>The Going</strong> are still with you. Someone who came every week hasn’t been in a month. A member who always renews early hasn’t replied. That’s a good time to ask what changed.</p>
+            <p class="lead"><strong>The Gone</strong> have already left. Their feedback can tell you what the next person might run into. If someone joined for advice and waited three weeks for a reply, start there.</p>
+            <p class="reason-example">I’d check how long other members waited, including the ones who stayed. Then we can try a faster first reply and see who comes back with a second question.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
       <div class="wrap">
         <div class="process-head">
-          <p class="section-tag">How it works</p>
-          <h2>You provide the list. I run the campaign.</h2>
+          <p class="section-tag">The Member Engine retention review</p>
+          <h2>Six questions I ask before renewal time.</h2>
         </div>
-
         <div class="steps">
-          <article class="step">
-            <span class="step-number">01</span>
-            <h3>We find the right people</h3>
-            <p>I review the available member records, identify who the campaign should target and segment people by why they left.</p>
-          </article>
-          <article class="step">
-            <span class="step-number">02</span>
-            <h3>I build and run it</h3>
-            <p>I shape the comeback offer, write the messages and run the email and text campaign.</p>
-          </article>
-          <article class="step">
-            <span class="step-number">03</span>
-            <h3>You welcome them back</h3>
-            <p>You see the replies, returning members and recovered revenue. No vague marketing report.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="trust-section">
-      <div class="wrap">
-        <div class="trust-card">
-          <p class="section-tag">Your customer data</p>
-          <div>
-            <h2>Your list stays yours.</h2>
-            <p class="lead">The campaign is sent under your business name, using only former members you are permitted to contact. Wherever practical, it runs through your existing email or membership platform.</p>
-            <ul class="trust-list">
-              <li><span class="tick" aria-hidden="true">✓</span><span><strong>You approve every message and offer</strong> before anything is sent.</span></li>
-              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Every message includes a clear opt-out</strong> and existing do-not-contact records are excluded.</span></li>
-              <li><span class="tick" aria-hidden="true">✓</span><span><strong>Your list is never reused or shared.</strong> Any exported data is deleted after the campaign and reporting are complete.</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="offer">
-      <div class="wrap offer-grid">
-        <div>
-          <p class="eyebrow">The first campaign</p>
-          <h2>Your first win-back campaign is free.</h2>
-          <p class="lead">I’m looking for three membership businesses to run a focused seven-day win-back campaign with. There is no setup fee, campaign fee or success fee. You keep every member and every dollar recovered.</p>
-        </div>
-        <div class="offer-box">
-          <strong>No ad spend. No fee. No long contract.</strong>
-          <p>Member Engine is new, so I’m earning the first case studies by doing the work for free. If the campaign produces useful results, I’ll ask for an honest testimonial and permission to document the results without identifying your customers.</p>
-          <p style="margin-top: 18px;"><strong style="display: inline; color: #ffffff; font-size: inherit;">For reporting:</strong> a member is counted as won back when a former member who received the campaign restarts or purchases a paid membership within 14 days of the first message.</p>
+          <article class="step"><span class="step-number">01</span><h3>What did they join for?</h3><p>Someone joins for advice. They get six welcome emails. How long does it take to get their first useful answer?</p></article>
+          <article class="step"><span class="step-number">02</span><h3>Why come back?</h3><p>Look at the gap between the first visit and the second. Try offering a specific next session while they’re still there.</p></article>
+          <article class="step"><span class="step-number">03</span><h3>Who would notice?</h3><p>Ask a new member who they know by name. A personal introduction can make it easier to walk into a room a second time.</p></article>
+          <article class="step"><span class="step-number">04</span><h3>Did the message arrive in time?</h3><p>Put the invitation beside the booking deadline. A member who missed out might simply have heard too late.</p></article>
+          <article class="step"><span class="step-number">05</span><h3>What changed?</h3><p>Compare people with their own routines. A regular who misses three weeks is worth checking in on. A quiet reader might be perfectly happy.</p></article>
+          <article class="step"><span class="step-number">06</span><h3>What comes next?</h3><p>Ask long-standing members what they’d like to learn or contribute. Some might want to mentor a newcomer. Others are happy as they are.</p></article>
         </div>
       </div>
     </section>
@@ -1143,119 +1096,67 @@
         <div class="founder-card">
           <div class="founder-mark" aria-hidden="true">SF</div>
           <div>
-            <p class="eyebrow">Who you’ll work with</p>
+            <p class="eyebrow">Working together</p>
             <h2>Hi, I’m Steve Forrester.</h2>
-            <p class="lead">I started Member Engine to do one clearly defined job: help membership businesses recover customers they have already spent time and money acquiring.</p>
-            <p class="lead">Member Engine is new. That’s why I’m not asking the first three businesses to rely on testimonials I don’t have yet. I’ll run the first campaign free, measure what happens and let the results speak for the work. You’ll deal directly with me from reviewing the former-member list and shaping the offer through to writing the campaign and reporting the results.</p>
+            <p class="lead">I run Member Engine in Melbourne. I work directly with membership businesses and associations to find the point where people stop getting what they joined for.</p>
+            <p class="lead">We’ll look at your numbers together, choose one change your team can make with the tools you already use, and agree on how to tell if it helped.</p>
+            <p class="lead">You’ll know what to try, who will do it and when we’ll check the results.</p>
+            <a class="button" href="#start">Talk to me about your members →</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap fit-grid">
-        <div>
-          <p class="section-tag">Who it’s for</p>
-          <h2>Built for local membership businesses.</h2>
-        </div>
-        <ul class="fit-list">
-          <li><span aria-hidden="true">01</span>Independent gyms and strength facilities</li>
-          <li><span aria-hidden="true">02</span>Fitness, Pilates and yoga studios</li>
-          <li><span aria-hidden="true">03</span>Martial arts and BJJ schools</li>
-          <li><span aria-hidden="true">04</span>Swim schools and kids’ activities</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="faq-section" aria-labelledby="faq-title">
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
       <div class="wrap faq-grid">
-        <div>
-          <p class="section-tag">Common questions</p>
-          <h2 id="faq-title">Before you hand over a list.</h2>
-        </div>
+        <div><p class="section-tag">Common questions</p><h2 id="faq-title">Getting started</h2></div>
         <div class="faq-list">
-          <details class="faq-item">
-            <summary>How old can my former-member list be?</summary>
-            <div class="faq-answer"><p>There isn’t one fixed cut-off. A list from the past few years may still be useful if the records are current and your business is permitted to contact those people. We’ll begin with the most recent and relevant former members, then decide whether older segments are worth including.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>What information do you need?</summary>
-            <div class="faq-answer"><p>At minimum, a first name and an email address or mobile number. Cancellation date, previous membership and the reason they left are helpful when available. I’ll also need your current unsubscribe and do-not-contact records. I don’t need payment details or sensitive health information.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>Will this annoy my former members?</summary>
-            <div class="faq-answer"><p>The campaign is designed to avoid a generic blast. Messages are limited, relevant to the reason someone left, sent under your business name and include a clear opt-out. You approve the audience, offer and messages before anything is sent.</p></div>
-          </details>
-          <details class="faq-item">
-            <summary>What happens after the free campaign?</summary>
-            <div class="faq-answer"><p>Nothing happens automatically. I’ll show you the results. If you’d like to run another campaign, we can talk about it. If not, there’s no obligation to continue.</p></div>
-          </details>
+          <details class="faq-item"><summary>Who do you work with?</summary><div class="faq-answer"><p>I work with people who run memberships, from professional associations and community organisations to studios and subscription businesses. If people make a regular decision to stay or leave, we can look at what shapes that decision.</p></div></details>
+          <details class="faq-item"><summary>What do I need for a first conversation?</summary><div class="faq-answer"><p>A rough count of how many people joined and left over the same period is enough. If people renew annually, bring the number due to renew and the number who did. Please keep names and member records out of the enquiry form.</p></div></details>
+          <details class="faq-item"><summary>Do we need new software?</summary><div class="faq-answer"><p>We start with what you have. A spreadsheet, your usual member records and a few conversations can be enough to see where to look first.</p></div></details>
+          <details class="faq-item"><summary>What will we measure?</summary><div class="faq-answer"><p>We agree on one change and what would count as progress. If the change is helping new members book a second visit, we might track how many return within a month. Then we check whether more of them stay when renewal comes around.</p></div></details>
         </div>
       </div>
     </section>
 
     <section class="final-cta" id="start">
       <div class="wrap">
-        <h2>Got a list of old members?</h2>
-        <p>Leave your email and I’ll get in touch about the free seven-day campaign.</p>
+        <h2>Where are you losing members?</h2>
+        <p>Leave your email and I’ll get in touch. We’ll start with what you’ve noticed and work out which numbers are worth checking first.</p>
         <div class="sender-form-field" data-sender-form-id="mtshomfnevoe49szoo1" style="text-align: left"></div>
-        <p class="sender-privacy">By submitting, you’re asking Member Engine to contact you about a win-back campaign. Read the <a href="privacy.html">privacy notice</a>.</p>
+        <p class="sender-privacy">You’re asking Member Engine to contact you about member retention. Read the <a href="/privacy">privacy notice</a>.</p>
       </div>
     </section>
   </main>
-
-  <footer>
-    <div class="wrap footer-row">
-      <span>© <span id="year"></span> Member Engine</span>
-      <span><a href="privacy.html">Privacy</a> · Win-back campaigns for local membership businesses.</span>
-    </div>
-  </footer>
-
+  <footer><div class="wrap footer-row">
+    <span>© <span id="year"></span> Member Engine · Melbourne, Australia</span>
+    <span><a href="/facts">About Member Engine</a> · <a href="/privacy">Privacy</a></span>
+  </div></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
-
-    const calculator = {
-      members: document.getElementById('past-members'),
-      fee: document.getElementById('monthly-fee'),
-      rate: document.getElementById('winback-rate')
-    };
-
-    const currency = new Intl.NumberFormat('en-AU', {
-      style: 'currency',
-      currency: 'AUD',
-      maximumFractionDigits: 0
-    });
-
-    const wholeNumber = new Intl.NumberFormat('en-AU');
-
-    function setRangeFill(input) {
-      const progress = ((input.value - input.min) / (input.max - input.min)) * 100;
-      input.style.setProperty('--fill', progress + '%');
-    }
-
+    const byId = id => document.getElementById(id);
+    const controls = ['joins', 'losses', 'saved'].map(byId);
+    const signed = n => n > 0 ? '+' + n : String(n);
     function updateCalculator() {
-      const formerMembers = Number(calculator.members.value);
-      const monthlyFee = Number(calculator.fee.value);
-      const winbackRate = Number(calculator.rate.value);
-      const membersRecovered = Math.round(formerMembers * winbackRate / 100);
-      const monthlyRevenue = membersRecovered * monthlyFee;
-
-      document.getElementById('past-members-value').textContent = wholeNumber.format(formerMembers);
-      document.getElementById('monthly-fee-value').textContent = currency.format(monthlyFee);
-      document.getElementById('winback-rate-value').textContent = winbackRate + '%';
-      document.getElementById('recovered-members').textContent = wholeNumber.format(membersRecovered);
-      document.getElementById('monthly-revenue').textContent = currency.format(monthlyRevenue);
-      document.getElementById('ninety-day-revenue').textContent = currency.format(monthlyRevenue * 3);
-
-      Object.values(calculator).forEach(setRangeFill);
+      const [joins, losses, saved] = controls;
+      saved.max = losses.value;
+      saved.disabled = Number(losses.value) === 0;
+      byId('saved-max').textContent = losses.value;
+      for (const input of controls) {
+        byId(input.id + '-value').textContent = input.value;
+        input.style.setProperty('--fill', 100 * input.value / Math.max(1, input.max) + '%');
+      }
+      const net = Number(joins.value) - Number(losses.value);
+      const extra = Number(saved.value);
+      byId('net').textContent = signed(net);
+      byId('scenario').textContent = signed(net + extra);
+      byId('remaining').textContent = Number(losses.value) - extra;
+      byId('explain').textContent = saved.disabled ? 'Nobody left in this period. Every new sign-up added to your membership.' :
+        extra ? 'Keeping ' + extra + ' more ' + (extra === 1 ? 'member' : 'members') + ' would have the same effect on headcount as signing up ' + extra + ' more.' :
+        'Net change is the number who joined minus the number who left.';
     }
-
-    Object.values(calculator).forEach(function (input) {
-      input.addEventListener('input', updateCalculator);
-    });
-
+    controls.forEach(input => input.addEventListener('input', updateCalculator));
     updateCalculator();
-
   </script>
 </body>
 </html>
